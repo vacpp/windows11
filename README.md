@@ -1,54 +1,80 @@
-# Perfect Windows 11
+<h1 align="center">Perfect Windows 11</h1>
 
-![Perfect Windows 11 Banner](https://i.imgur.com/u9W2jZo.png)
+<p align="center">
+  <strong>2.0.0 &nbsp; · &nbsp; All in one</strong><br>
+  One batch file to tune Windows, check your system, and make your PC feel like yours.
+</p>
 
-A safe, configurable batch script to optimize Windows 11: enhance privacy, tune services, boost performance, and apply custom tweaks. All changes are toggleable and reversible.
+<p align="center">
+  <a href="Perfect%20Windows%2011.bat"><strong>Get the batch file</strong></a> &nbsp; · &nbsp;
+  <a href="#quick-start">Quick start</a> &nbsp; · &nbsp;
+  <a href="Docs/Features.md">Feature guide</a> &nbsp; · &nbsp;
+  <a href="Docs/Tests.md">Function tests</a>
+</p>
 
-[![Stars](https://img.shields.io/github/stars/vacisdev/windows11?style=for-the-badge)](https://github.com/vacisdev/windows11/stargazers)
-[![Forks](https://img.shields.io/github/forks/vacisdev/windows11?style=for-the-badge)](https://github.com/vacisdev/windows11/network/members)
-[![Issues](https://img.shields.io/github/issues/vacisdev/windows11?style=for-the-badge)](https://github.com/vacisdev/windows11/issues)
-[![License](https://img.shields.io/github/license/vacisdev/windows11?style=for-the-badge)](https://github.com/vacisdev/windows11/blob/main/LICENSE.md)
+<p align="center">
+  <img src="Preview.gif" width="720" alt="Simulated CMD session showing Game Mode, capture settings, a plan review and a scrolling system report."><br>
+  <a href="CHANGELOG.md">What's new in 2.0.0</a>
+</p>
 
-## Features
+<p align="center">
+  <strong>Windows 11 &nbsp; / &nbsp; Windows 10 (1809+)</strong><br>
+  One batch file &nbsp; · &nbsp; Built-in Windows tools &nbsp; · &nbsp; No installer
+</p>
 
-- **Privacy Hardening**: Disable telemetry, ads, and data collection.
-- **Service Tuning**: Safe optimization (keeps HID/biometrics; optional login safeguard).
-- **Gaming Tweaks**: Disable GameDVR, optimize scheduler and multimedia.
-- **UI Customizations**: Remove taskbar ads, suggestions, and unnecessary buttons.
-- **Network Optimizations**: Disable Wi-Fi Sense and feeds.
-- **Power Management**: Disable hibernation for disk savings (affects Fast Startup).
-- **Safe Cleanup**: Clear temp files and caches (no prefetch/logs).
-- **Advanced Options**: Group svchost, enable legacy boot menu, disable mitigations (not recommended).
-- **Restore Tools**: Revert changes via built-in options or registry backups.
+## Quick start
 
-All tweaks are optional and logged. Backups and restore points are created automatically.
+1. Download [**Perfect Windows 11.bat**](Perfect%20Windows%2011.bat) with **Download raw file**. Run it under your own account. Use **Run as administrator** for machine-wide changes.
+2. Open **S · Quick picks** or choose a category. Each setting shows its stored value and the available choices. Pick one to queue it. Reports run right in the console.
+3. Press **E** to review. Check each page with **C**, then press **Y** to apply. Yellow warnings require **X** as a final check. **N** takes you back without applying anything.
 
-## Quick Start
+> **Try it first** &nbsp; Press **3 → 1** for Game Mode. Pick **On**, then hit **E** to review. If it's already on, there's nothing to apply.
 
-1. Clone the repo: `git clone https://github.com/vacisdev/windows11`
-2. Run as Admin: Double-click `Start Optimize Windows.bat`
-3. Toggle options in the menu.
-4. Apply changes and reboot.
+## Find your setup
 
-**Pro Tip**: Backup data and create a restore point first.
+| I want to… | Go to |
+| --- | --- |
+| Turn off instant replays, capture and the Xbox button | **S → 2 → Off** · Game Bar controls |
+| Prioritize games and cut desktop motion | **S → 3** · Gaming focus |
+| Cut tips and personalized offers | **S → 5** · Fewer suggestions |
+| Check memory use or limit background work | **1** · Speed and input |
+| Change diagnostic data | **4 → T → 2 → 1** · Windows diagnostic data |
+| Set screen and sleep timers | **5 → T → 3** · Power and network |
+| Remove individual Store apps | **6 → T → 2** · Remove Store apps |
 
-## Usage
+**Game Bar** keeps its **Win + G** shortcut. The On preset allows captures again and leaves instant replays up to you. **Privacy and AI** distinguishes On, allowing a feature, and returning control to each app. Windows edition, hardware and account rules still apply. [Check available settings and limits](Docs/Features.md).
 
-- Launch the script to see the menu with toggles (ON/OFF).
-- Preview changes with [P], apply with [A], restore with [R].
-- Logs and backups saved in `_perfectwindows` folder.
-- Monitor system after changes; reboot to apply fully.
+## Controls
 
-## Contribute
+Long reports scroll inside the console. Use **↑ ↓** for single lines, **← →** or **Page Up / Page Down** for pages, and **Home / End** for the first or last line. **Esc** or **Q** closes the report. Short reports fit on one screen.
 
-- Report bugs or suggest features via [Issues](https://github.com/vacisdev/windows11/issues).
-- Submit code via Pull Requests.
-## Support
+| Key | What it does |
+| --- | --- |
+| **↑ ↓** · **Enter** · **1–7** | Move, select or jump to a row |
+| **← →** · **T** | Change pages or jump to a tab |
+| **Esc** · **F** | Go back or refresh stored values |
+| **P** · **L** | View your plan. Select a row to drop it or clear the plan with **L** |
+| **E** · **N** | Review queued changes or cancel the review |
+| **R** | Browse backups. Select one to restore or press **E** to review all |
+| **M** · **Q** | Toggle motion or quit |
 
-- Open an [Issue](https://github.com//windows11/issues) for help.
+## Before you apply
 
-## License
+**Settings** keep their first saved value across edits. **R** brings it back, including removing a value that was originally absent. If something else changed it, check the conflict before proceeding.
 
-MIT License - see [LICENSE.md](https://github.com//windows11/blob/main/LICENSE.md).
+**Actions** include power plans, timers, cleanup, repairs and app removal. Restore doesn't cover them. Removing apps can delete local data. Back up important files first. **S → 1** queues a restore point before other changes. It requires administrator rights and active System Protection. If creation fails, the rest of the plan stays queued.
 
-Made with ❤️ by [Václav](https://github.com/vacisdev).
+<details>
+<summary><strong>Console and compatibility</strong></summary>
+
+Classic CMD uses the standard Command Prompt shortcut when available. It requests 80 × 24 once and leaves your font and code page alone. Existing terminals keep their own scrollback. Windows Terminal controls its own size.
+
+Built-in Windows PowerShell handles arrow keys, several reports, restore points and app removal. Use `"Perfect Windows 11.bat" /Still` to skip animations or `"Perfect Windows 11.bat" /Plain` for text mode. In text mode, use numbers, **A / D** for pages and **0** for back. Windows command output follows the system language.
+
+[Function checks](Docs/Tests.md) use simulated values and static command checks. Live Windows behavior and performance gains remain unverified. Check [Windows 10 servicing dates](https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025) before relying on an older build.
+
+</details>
+
+---
+
+[Feature guide](Docs/Features.md) &nbsp; · &nbsp; [Function tests](Docs/Tests.md) &nbsp; · &nbsp; [Wallpapers](Wallpaper/) &nbsp; · &nbsp; [MIT license](LICENSE.md)
